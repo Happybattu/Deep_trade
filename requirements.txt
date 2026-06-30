@@ -2,3 +2,8 @@ streamlit
 feedparser
 yfinance
 pandas
+numpy 
+requests 
+beautifulsoup4 
+plotly 
+altair
